@@ -1,0 +1,249 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.banner{
+    min-height: 500px;
+    width: 100%;
+    background-image: linear-gradient(rgba(69, 42, 165, 0.283), rgba(178, 229, 238, 0.264)),url(./images/church\ n.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+.navbar{
+    height: 70px;
+    width: 90%;
+    background-color: rgba(255, 0, 21, 0.244);
+    margin: auto;
+    margin-top: 10px;
+    transition: 0.10s;
+    
+
+}
+.banner ul{
+    list-style-type: none;
+    display: flex;
+    margin-left: 50px;
+    margin-top: -40px;
+    
+
+}
+.banner ul li{
+    margin-left: 50px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: black;
+}
+.navbar ul a{
+    text-decoration: none;
+    color: rgb(12, 12, 12);
+    font-size: 20px;
+}
+.navbar ul :hover{
+    color: red;
+    border-bottom: 1px;
+}
+.navbar  li a{
+  text-decoration: none;
+}
+.text{
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-left: 100px;
+    margin-top: 30vh;
+}
+
+.picha1{
+    width: 100%;
+    height: 400px;
+    margin-top: 10px;
+    background-image: linear-gradient(rgba(255, 255, 0, 0.178),rgba(255, 192, 203, 0.479)), url(./images/church\ 2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 30px;
+}
+.text{
+    margin-top: 5px;
+    width: 100%;
+    margin-left: 300px;
+    margin-right: 50px;
+    text-align: center;
+}
+.picha2{
+     width: 50%;
+    height: 400px;
+    margin-top: 10px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.027),rgba(253, 4, 46, 0.027)), url();
+    margin-left: 300px;
+    background-position:center ;
+}
+.banner h1{
+    margin-left: 60px;
+}
+.text{
+    width: 95%;
+    height: 400px;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+    margin-left: -1%;
+    margin-top: -10px;
+    border-radius: 10px;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+.text h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+
+}
+.text p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-left: 40px;
+    margin-right: 40px;
+    
+    
+
+}
+
+
+.content{
+    width: 100%;
+    height: 400px;
+    margin-top: 10px;
+    
+    
+}
+
+.t{
+    color: rgb(1, 9, 6);
+    width: 40%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-left: 30px;
+}
+.pic img{
+    width: 50%;
+    height: 400px;
+    margin-left: 45%;
+    margin-top: -167px;
+    background: #fff;
+    border-radius: 10px;
+    
+}
+.b button{
+  padding: 10px;
+  background-color: #3b0230;
+  border-radius: 15px;
+  border: yellow solid 2px;
+  text-align: none;
+}
+button a{
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 10px;
+  text-decoration: none;
+
+}
+
+
+
+
+
+
+   
+
+.church-footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1 1 220px;
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.footer-column p,
+.footer-column li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons a {
+  color: #ecf0f1;
+  margin-right: 12px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f1c40f;
+}
+
+.newsletter-form {
+  margin-top: 10px;
+}
+
+.newsletter-form input[type="email"] {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  width: 70%;
+  margin-bottom: 10px;
+}
+
+.newsletter-form button {
+  padding: 8px 16px;
+  background-color: #f1c40f;
+  border: none;
+  color: #2c3e50;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.newsletter-form button:hover {
+  background-color: #d4ac0d;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  border-top: 1px solid #7f8c8d;
+  padding-top: 15px;
+}
+
+
+
+

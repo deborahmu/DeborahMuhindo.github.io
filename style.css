@@ -1,0 +1,333 @@
+.body{
+    margin: 0%;
+    padding: 0%;
+}
+.banner{
+    min-height: 500px;
+    width: 100%;
+    background-image: linear-gradient(rgba(229, 241, 124, 0.397), rgba(14, 16, 16, 0.199)),url(./images/church\ n.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+.navbar2{
+    height: 70px;
+    width: 90%;
+    margin: auto;
+    margin-top: 10px;
+    transition: 0.10s;
+
+}
+.banner ul{
+    list-style-type: none;
+    display: flex;
+    margin-left: 50px;
+    margin-top: -40px;
+
+}
+.banner ul li{
+    margin-left: 50px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+.navbar ul a{
+    text-decoration: none;
+    color: rgb(12, 12, 12);
+    font-size: 20px;
+    
+    
+}
+.navbar2 a{
+  text-decoration: none;
+}
+.navbar ul :hover{
+    color: red;
+    border-bottom: 1px;
+}
+.text{
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 3em;
+    margin-left: 100px;
+    margin-top: 30vh;
+    text-align: center;
+}
+.content{
+    width: 100%;
+    height: 300px;
+    margin-top: 20px;
+    display: flex;
+}
+.mission{
+    width: 30%;
+    height: 300px;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+    border-radius: 20px;
+    margin-left: 10px;
+    border: black solid 0.5px;
+    
+    
+}
+.mission h1{
+   text-align: center;
+   font-size: 1.5em;
+   font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.mission p{
+   text-align: center;
+   font-size: 1.3em;
+   font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.vision{
+     width: 35%;
+    height: 300px;
+     margin-left: 4%;
+      box-shadow: 0.5px 0.5px 0.5px 0.5px;
+      border-radius: 20px;
+      border: black solid 0.5px;
+}
+.vision h2{
+   text-align: center;
+   font-size: 1.5em;
+   font-family: Arial, Helvetica, sans-serif;
+  
+    
+    
+}
+.vision p{
+   text-align: center;
+   font-size: 1.3em;
+   font-family: Arial, Helvetica, sans-serif;
+  
+    
+    
+}
+.programs{
+   width: 30%;
+    height: 300px;
+    margin-left: 8%;
+     box-shadow: 0.5px 0.5px 0.5px 0.5px;
+     border-radius: 20px;
+     border: black solid 0.5px;
+}
+.programs h3{
+     text-align: center;
+   font-size: 1.5em;
+   font-family: Arial, Helvetica, sans-serif;
+  
+   
+}
+.programs p{
+     text-align: center;
+   font-size: 1.3em;
+   font-family: Arial, Helvetica, sans-serif;
+  
+   
+}
+
+
+.logo img{
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 30px;
+}
+.text2{
+    width: 100%;
+    height: 400px;
+    background-color: rgba(128, 128, 128, 0.232);
+    display: flex;
+    margin-top: 20px;
+
+}
+.picha1 img{
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px;
+    margin-left: 10px;
+}
+.picha1 img:hover{
+    background: bounce;
+   
+}
+.text3{
+    width: 60%;
+    height: 400px;
+    margin-left: 5%;
+}
+.text3 h2{
+   text-align: center;
+   font-size: 2em;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+.text3 p{
+   text-align: center;
+   font-size: 1.5em;
+   font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+.button{
+  margin-left: 40%;
+  margin-top: 20px;
+  width: 100px;
+  height: 45px;
+  background-color: rgba(255, 0, 0, 0.465);
+  border: black solid 2px;
+  border-radius: 10px;
+  
+  
+  
+}
+.button h5{
+    text-align: center;
+    text-decoration: none;
+  
+  
+  
+}
+.button:hover{
+    background-color: aqua;
+  
+  
+  
+}
+.container{
+    width: 100%;
+    height: 400px;
+    background-color: rgba(249, 188, 188, 0.325);
+    display: flex;
+    margin-top: 20px;
+}
+.wewe img{
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px;
+    margin-left: -2;
+}
+.text3 h2{
+   text-align: center;
+   font-size: 2em;
+   font-family: Arial, Helvetica, sans-serif;
+}
+.text4 h4{
+   text-align: center;
+   font-size: 2em;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+.text4 p{
+     text-align: center;
+   font-size: 1.3em;
+   font-family: Arial, Helvetica, sans-serif;
+  
+   
+}
+
+
+
+.picha2{
+    width: 50%;
+    height: 400px;
+    margin-top: 10px;
+   
+    border-radius: 10px;
+}
+.m{
+    margin-top: -50px;
+    margin-left: 100px;
+}
+.church-footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1 1 220px;
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.footer-column p,
+.footer-column li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons a {
+  color: #ecf0f1;
+  margin-right: 12px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f1c40f;
+}
+
+.newsletter-form {
+  margin-top: 10px;
+}
+
+.newsletter-form input[type="email"] {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  width: 70%;
+  margin-bottom: 10px;
+}
+
+.newsletter-form button {
+  padding: 8px 16px;
+  background-color: #f1c40f;
+  border: none;
+  color: #2c3e50;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.newsletter-form button:hover {
+  background-color: #d4ac0d;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  border-top: 1px solid #7f8c8d;
+  padding-top: 15px;
+}
+
+
+
